@@ -1,0 +1,114 @@
+/* Write your CSS here */
+.app-con {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #cffcf1;
+  min-height: 100vh;
+  font-family: Roboto;
+}
+
+.heading {
+  color: #1e293b;
+  margin-top: 20px;
+}
+
+.digital-timer-con {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #defafe;
+  width: 80%;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 16px 0px #bfbfbf;
+}
+
+.timer-display-con {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/digital-timer-elapsed-bg.png');
+  background-size: cover;
+  background-position: center;
+  height: 250px;
+  width: 250px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.timer-display {
+  text-align: center;
+}
+
+.time {
+  font-size: 40px;
+  color: #ffffff;
+}
+
+.status {
+  font-size: 20px;
+  color: #ffffff;
+}
+
+.controls-con {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.timer-controller-con {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.timer-controller-btn {
+  display: flex;
+  align-items: center;
+  margin: 0 10px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.timer-controller-icon {
+  height: 30px;
+  margin-right: 8px;
+}
+
+.timer-controller-label {
+  font-size: 18px;
+  color: #0f172a;
+}
+
+.timer-limit-controller-con {
+  text-align: center;
+}
+
+.limit-label {
+  font-size: 16px;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.timer-limit-controller {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.limit-controller-button {
+  background-color: #00d9f5;
+  border: none;
+  font-size: 20px;
+  padding: 5px 15px;
+  margin: 0 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.limit-value {
+  font-size: 20px;
+  color: #0f172a;
+}
